@@ -12,6 +12,7 @@ import { NotFoundPage } from "@/pages/NotFoundPage";
 export function SearchPage() {
   const { serviceSlug } = useParams();
   const page = pages.find(p => p.slug === (serviceSlug ?? "service-areas"));
+  if (serviceSlug === "car-wraps" || serviceSlug === "vinyl-wraps") return <VinylPageRedirect />;
   return page ? <SearchContent page={page} /> : <NotFoundPage />;
 }
 function SearchContent({page}: {page: typeof pages[number]}) {
@@ -34,4 +35,9 @@ function SearchContent({page}: {page: typeof pages[number]}) {
 }
 export function ServicePageLinks() {
   return <nav aria-label="Service and location guides" className="mt-10 flex flex-wrap gap-x-6 gap-y-4">{pages.filter(p => ["car-wraps","paint-protection-film","window-tint","ceramic-coating","service-areas"].includes(p.slug)).map(p => <Link className="text-sm text-accent underline underline-offset-4" key={p.slug} to={p.slug === "service-areas" ? "/service-areas" : `/services/${p.slug}`}>{p.title}</Link>)}</nav>;
+}
+
+function VinylPageRedirect() {
+  useEffect(() => { window.location.replace("/services/car-wraps/" + window.location.hash); }, []);
+  return <p className="p-8">Opening vinyl wraps… <a href="/services/car-wraps/">Continue to vinyl wraps</a></p>;
 }

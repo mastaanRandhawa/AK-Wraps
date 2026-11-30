@@ -1,0 +1,251 @@
+/* Service-page styling aligned with AK Wraps' PPF page. */
+body{font-size:16px;line-height:1.7;color:#f4f8fb;background:#06111d}
+.wrap{max-width:1180px;padding-inline:28px}section{padding:76px 0}h2{font-size:clamp(32px,4.2vw,48px);font-weight:700;line-height:1.08;letter-spacing:-.035em}h3{font-size:23px}.eyebrow{font-size:13px;letter-spacing:.17em;color:#73dcea;margin-bottom:18px}.lead{font-size:17px;max-width:720px;color:#bdcbd6}.btn{font-size:13px;min-height:48px;letter-spacing:.1em;transition:background .2s,box-shadow .2s}.btn:hover{box-shadow:0 0 24px #33d7f230}.intro{font-size:17px;max-width:610px;line-height:1.8}.hero .wrap{padding-top:72px;padding-bottom:56px}.hero:after{background:linear-gradient(90deg,#020509f5,#020509ce 50%,#02050965),linear-gradient(0deg,#06111d,transparent 35%)}.hero h1{max-width:900px}.hero-price{margin-top:28px;padding-left:18px;border-left:3px solid #33d7f2;display:flex;flex-wrap:wrap;align-items:baseline;gap:8px 16px}.hero-price small{font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:#b8cbd7}.hero-price strong{font-family:Outfit,sans-serif;font-size:44px;font-weight:800;line-height:1;color:#33d7f2}.hero-price span{font-size:14px;color:#c9d5dd}.trust{font-size:14px;justify-content:space-between;padding-block:23px}.award{border-radius:16px;padding:17px 20px}.award strong{font-size:16px}
+#wrap-pricing{background:radial-gradient(ellipse at 0 15%,#0e64732b,transparent 50%)}.pricing-layout{margin-top:34px;gap:24px}.price-table{background:#020509;border:1px solid #33d7f280;border-radius:20px;box-shadow:0 12px 50px #0003}.price-table caption{font-family:Outfit,sans-serif;font-size:25px;padding:24px 26px}.price-table thead{background:#102837}.price-table tbody tr:nth-child(even){background:#0a1823}.price-table tbody tr:hover{background:#12303d}.price-table th,.price-table td{padding:20px 26px}.price-table td{font-family:Outfit,sans-serif;font-size:27px}.price-table th{border-color:#ffffff13}.price-table td{border-color:#ffffff13}.pricing-note{line-height:1.7;color:#aabcc9}
+.warranty-card{background:linear-gradient(135deg,#082735,#08131c 54%,#090e16);border:1px solid #33d7f2;border-radius:20px;padding:32px;box-shadow:0 0 40px #33d7f210}.warranty-mark{width:58px;height:58px;display:grid;place-items:center;margin-bottom:22px;border-radius:16px;color:#33d7f2;background:#33d7f210;border:1px solid #33d7f24d}.warranty-mark svg{width:30px;height:30px}.warranty-card h3{font-size:clamp(30px,3.2vw,40px);line-height:1.04;text-transform:uppercase;font-weight:900;max-width:360px}.warranty-card h3 span{color:#33d7f2}.warranty-card p{color:#c8d7df}.warranty-card .pricing-pending{color:#8ca9ba;font-size:13px}.warranty-card .btn{width:100%}
+#film-brands{background:radial-gradient(ellipse at 100% 20%,#0c536526,transparent 55%),#050f19;border-top:1px solid #33d7f21f;border-bottom:1px solid #33d7f21f}.brand-picker{gap:18px}.brand-picker button:not(:first-child){box-shadow:0 10px 24px #0003}.brand-stage{border-image:none;border-bottom:2px solid #33d7f2;background:linear-gradient(140deg,#fff,#eaf1f5)}.colour-tools{background:#020509;padding:22px;border:1px solid #33d7f24d;border-radius:16px;margin-top:30px}.colour-tools label{color:#c2d5e0}.colour-tools input,.colour-tools select{border-color:#ffffff30;background:#071724}.colour-tools input:focus,.colour-tools select:focus{outline:2px solid #33d7f2;outline-offset:2px}.colour-card{background:#020509;border-color:#33d7f259;box-shadow:0 8px 24px #0003}.colour-card:hover{border-color:#33d7f2}.colour-body{padding:22px}.colour-body h3{font-size:23px}.colour-body button{margin-top:auto}.colour-image{aspect-ratio:1.5}.catalogue-status{color:#c8d7e0}.catalogue-note{max-width:850px}.colour-dialog{border-color:#33d7f2;background:#06111d}.photo-controls button{min-height:44px}
+.coverage article,.steps article{border-color:#33d7f275;background:linear-gradient(140deg,#06111b,#020509);padding:28px;box-shadow:0 10px 35px #0002}.coverage article:hover{border-color:#33d7f2}.coverage article h3{font-size:24px}.section-icon{color:#33d7f2;width:28px;height:28px;display:block;margin-bottom:20px}.coverage article p,.steps article p{margin-bottom:0}.steps .num{font-family:Outfit,sans-serif;font-size:28px;font-weight:700;color:#33d7f2}.steps h3{font-size:22px}.projects{gap:24px}.projects article{padding:0;overflow:hidden;border-color:#33d7f275;border-radius:20px}.projects img{width:100%;height:320px;object-fit:cover;border-radius:0}.projects h3,.projects p,.projects a{margin-left:24px;margin-right:24px}.projects h3{font-size:27px}.projects a{margin-bottom:26px;color:#33d7f2;text-underline-offset:5px}.band{margin:20px auto;background:linear-gradient(110deg,#073747,#06131e 60%);padding:40px 0;border-color:#33d7f26b}.band h2{font-size:34px}.quote{background:radial-gradient(ellipse at 0% 40%,#0c546330,transparent 60%)}.quote-layout{gap:48px;align-items:start}.quote form{padding:32px;border-radius:20px;box-shadow:0 18px 60px #0004}.quote form h3{font-size:28px;margin-top:0}.fields{gap:20px}label{font-size:14px}input,select,textarea{padding:13px;border-radius:8px;font-size:16px}textarea{min-height:130px}.quote form .btn{width:100%;margin-top:20px}.quote li{margin-bottom:12px}.quote li::marker{color:#33d7f2}#faq details{background:#020509;border:1px solid #33d7f240;border-radius:12px;margin:12px 0;padding:0 22px}#faq summary{padding:20px 0;font-weight:600;font-size:16px}#faq details[open]{border-color:#33d7f2}#faq details p{padding-bottom:20px;margin-top:0}.footer{padding:48px 0;border-top:1px solid #33d7f22b}
+@media(min-width:1000px){.colour-grid:has(.colour-card:nth-child(4):last-child){grid-template-columns:repeat(4,minmax(0,1fr))}.colour-grid:has(.colour-card:nth-child(4):last-child) .colour-body{padding:17px}.colour-grid:has(.colour-card:nth-child(4):last-child) h3{font-size:20px}}
+@media(max-width:800px){section{padding:55px 0}.wrap{padding-inline:20px}.hero .wrap{padding-top:52px}.hero h1{font-size:clamp(42px,7.3vw,62px)}.intro{font-size:16px}.pricing-layout{grid-template-columns:1fr}.warranty-card{padding:28px}.warranty-card h3{max-width:none}.warranty-card .btn{width:auto}.trust{justify-content:flex-start;gap:12px 24px}.quote-layout{gap:28px}.coverage,.steps{grid-template-columns:1fr 1fr}.coverage article,.steps article{padding:23px}.colour-tools{padding:18px}.projects img{height:290px}}
+@media(max-width:520px){.coverage,.steps{grid-template-columns:1fr}.price-table th,.price-table td{padding:17px 14px}.price-table td{font-size:24px}.price-table caption{padding:22px 16px;font-size:23px}.warranty-card{padding:24px}.quote form{padding:22px}.hero-price strong{font-size:39px}.hero-price span{flex-basis:100%}.btn{font-size:12px}.brand-picker{gap:12px}.colour-tools{padding:15px}.projects img{height:240px}.award{padding:16px}.trust{font-size:13px}.hero .actions .btn{flex:1}.band h2{font-size:30px}}
+
+.vehicle-class{display:flex;align-items:center;gap:16px}.vehicle-icon{display:grid;place-items:center;flex:0 0 52px;color:#33d7f2}.vehicle-icon svg{width:52px;height:40px}.vehicle-class>span:last-child{line-height:1.45}@media(max-width:520px){.vehicle-class{gap:10px}.vehicle-icon{flex-basis:38px}.vehicle-icon svg{width:38px;height:32px}}
+.vehicle-icon{flex-basis:94px;color:#33d7f2;filter:drop-shadow(0 0 5px #33d7f22b)}.vehicle-icon svg{width:94px;height:42px}.vehicle-class{gap:18px}@media(max-width:520px){.vehicle-icon{flex-basis:66px}.vehicle-icon svg{width:66px;height:34px}.vehicle-class{gap:10px}}
+/* Refined pricing presentation */
+.price-table{position:relative;border:1px solid #33d7f270;border-radius:22px;background:#030b12;box-shadow:0 20px 55px #0004,0 0 32px #33d7f20b;overflow:hidden}
+.price-table caption{position:relative;padding:30px 28px 28px;background:radial-gradient(ellipse at 8% 0%,#15516680,transparent 75%),linear-gradient(110deg,#0b2130,#030b12);font-size:27px;letter-spacing:-.025em;border-bottom:1px solid #33d7f233}
+.price-table caption:before{content:'';display:block;width:42px;height:3px;background:#33d7f2;border-radius:3px;margin-bottom:14px;box-shadow:0 0 14px #33d7f260}
+.price-table thead{background:#0c202d}.price-table thead th{padding:15px 26px;font-size:12px;text-transform:uppercase;letter-spacing:.12em;color:#a3c3d4}.price-table thead th:last-child{white-space:nowrap;text-align:right}
+.price-table tbody tr,.price-table tbody tr:nth-child(even){background:linear-gradient(100deg,#0a1924,#040c14)}.price-table tbody tr:nth-child(even){background:linear-gradient(100deg,#0d2230,#081520)}
+.price-table tbody th,.price-table tbody td{padding-top:23px;padding-bottom:23px;border-bottom:1px solid #86bdcd13}
+.price-table tbody td{text-align:right;font-size:29px;letter-spacing:-.04em;color:#48ddf5;text-shadow:0 0 20px #33d7f21c}
+.vehicle-class{gap:20px}.vehicle-icon{flex-basis:100px;position:relative;height:54px;border-bottom:1px solid #33d7f23b;background:radial-gradient(ellipse at center,#33d7f213,transparent 73%);filter:drop-shadow(0 0 4px #33d7f23b)}.vehicle-icon svg{width:96px;height:42px}.vehicle-class>span:last-child{font-weight:500;font-size:16px}
+.price-table tbody tr:hover,.price-table tbody tr:nth-child(even):hover{background:linear-gradient(90deg,#123b4c,#0a1c29)}.price-table tbody tr:hover .vehicle-icon{filter:drop-shadow(0 0 7px #33d7f275)}
+.price-table .pricing-note{margin:0;padding:22px 26px 26px;background:#030b12;font-size:13px;line-height:1.8;color:#95afbf}
+@media(max-width:600px){.price-table caption{font-size:25px;padding:25px 22px}.price-table th,.price-table td{padding-left:18px;padding-right:18px}.price-table thead th{padding:14px 18px;font-size:11px;letter-spacing:.07em}.vehicle-class{gap:13px}.vehicle-icon{flex-basis:80px}.vehicle-icon svg{width:78px}.vehicle-class>span:last-child{font-size:15px}.price-table tbody td{font-size:27px}.price-table .pricing-note{padding:20px}}
+@media(max-width:420px){.vehicle-icon{flex-basis:52px;height:42px}.vehicle-icon svg{width:52px;height:31px}.vehicle-class{gap:9px}.vehicle-class>span:last-child{font-size:13px}.price-table tbody td{font-size:23px}.price-table th,.price-table td{padding-left:12px;padding-right:12px}.price-table thead th{padding-inline:12px}.price-table caption{font-size:23px}}
+/* Compact pricing rhythm */
+.price-table caption{padding:22px 26px 20px}.price-table caption:before{margin-bottom:10px}.price-table thead th{padding-top:12px;padding-bottom:12px}.price-table tbody th,.price-table tbody td{padding-top:15px;padding-bottom:15px}.vehicle-icon{height:46px}.price-table .pricing-note{padding:17px 24px 20px}
+@media(max-width:600px){.price-table caption{padding:20px}.price-table tbody th,.price-table tbody td{padding-top:14px;padding-bottom:14px}.price-table .pricing-note{padding:16px 18px 18px}}
+/* Emphasise vehicle classes and starting prices. */
+.vehicle-class>span:last-child{font-size:19px;font-weight:600;letter-spacing:-.015em}.price-table tbody td{font-family:Outfit,sans-serif;font-size:36px;font-weight:800;line-height:1.2;letter-spacing:-.035em;color:#52e4ff;text-shadow:0 0 16px #33d7f24d}.price-table tbody tr:hover td{color:#8af0ff;text-shadow:0 0 22px #33d7f270}
+@media(max-width:600px){.vehicle-class>span:last-child{font-size:18px}.price-table tbody td{font-size:33px}.vehicle-class{gap:12px}.vehicle-icon{flex-basis:72px}.vehicle-icon svg{width:70px}}
+@media(max-width:420px){.vehicle-class>span:last-child{font-size:16px}.price-table tbody td{font-size:28px}.vehicle-icon{flex-basis:44px}.vehicle-icon svg{width:44px}.vehicle-class{gap:8px}}
+#coverage .coverage{grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}#coverage .wrap-option{padding:22px;background:#02070b;border:1px solid #33d7f2;border-radius:17px;display:flex;flex-direction:column;box-shadow:0 8px 28px #0002}.option-top{display:flex;align-items:center;justify-content:space-between;margin-bottom:12px}.option-icon{display:grid;place-items:center;width:34px;height:34px;border:1px solid #33d7f24d;border-radius:50%;background:#08202b;color:#33d7f2}.option-icon svg{width:18px;height:18px}.option-badge{font-size:11px;font-weight:600;letter-spacing:.08em;border:1px dashed #33d7f28c;border-radius:18px;color:#33d7f2;padding:4px 12px}#coverage .wrap-option h3{font-size:21px;text-transform:uppercase;margin:0 0 8px;line-height:1.2}#coverage .wrap-option p{font-size:16px;line-height:1.5;color:#e4edf3;margin:0 0 10px}.wrap-option ul{list-style:none;padding:0;margin:0 0 16px}.wrap-option li{position:relative;padding-left:22px;margin:5px 0;font-size:15px;line-height:1.5}.wrap-option li:before{content:'+';position:absolute;left:0;color:#33d7f2;font-weight:700}.option-bottom{border-top:1px solid #33d7f23b;padding-top:12px;margin-top:auto;display:flex;align-items:center;justify-content:space-between;gap:14px}.option-bottom>span{font-size:14px;color:#acc1ce}.option-bottom .btn{font-size:11px;padding:12px 20px;min-height:44px;white-space:nowrap}.option-bottom .btn[aria-pressed=true]{background:#0b3341;color:#72eaff}.wrap-option.option-selected{box-shadow:0 0 0 1px #33d7f2,0 0 22px #33d7f21a!important}.selected-wrap-options{background:#0b2533;border:1px solid #33d7f25c;border-radius:10px;padding:16px;margin:18px 0;color:#dceff6}.selected-wrap-options ul{margin-bottom:0;padding-left:20px}@media(max-width:800px){#coverage .coverage{grid-template-columns:1fr}#coverage .wrap-option{padding:18px}}@media(max-width:380px){.option-bottom{align-items:flex-start;flex-direction:column}.option-bottom .btn{width:100%}}
+/* Compact colour cards */
+.colour-card .colour-image{aspect-ratio:1.8}.colour-card .colour-body{padding:15px}.colour-card .colour-brand{font-size:13px}.colour-card .colour-body h3{font-size:20px;line-height:1.2;margin:6px 0 7px}.colour-card .colour-code{font-size:13px;line-height:1.4}.colour-card .colour-body p{font-size:13px;line-height:1.4;margin:4px 0 12px}.colour-card .colour-body .btn{min-height:39px;padding:8px 14px;font-size:13px}.colour-grid{gap:16px}@media(min-width:1000px){.colour-grid:has(.colour-card:nth-child(4):last-child) .colour-body{padding:14px}.colour-grid:has(.colour-card:nth-child(4):last-child) h3{font-size:19px}}
+#projects .projects{grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}#projects .projects img{aspect-ratio:4/5;height:auto;object-fit:cover}#projects .projects h3{font-size:23px;margin-top:20px}#projects .projects p{font-size:15px}@media(max-width:1000px){#projects .projects{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:480px){#projects .projects{grid-template-columns:1fr}}
+/* Tighter transition from colour collection to wrap options. */
+#film-brands{padding-bottom:24px}#film-brands .catalogue-note{margin-bottom:0}#coverage{padding-top:28px}#coverage .eyebrow{margin-bottom:12px}
+#coverage .wrap-option{padding:16px}.wrap-option .option-top{margin-bottom:9px}#coverage .wrap-option h3{margin-bottom:7px}#coverage .wrap-option p{margin-bottom:7px}.wrap-option ul{margin-bottom:10px}.wrap-option li{margin:3px 0}.wrap-option .option-bottom{padding-top:10px}.option-bottom .btn{padding:10px 18px;min-height:40px}
+
+/* Compact real-project card details. */
+#projects .projects{gap:16px}#projects .projects img{display:block}#projects .projects h3,#projects .projects p,#projects .projects a{margin-left:18px;margin-right:18px}#projects .projects h3{margin-top:16px;margin-bottom:7px;font-size:22px;line-height:1.25}#projects .projects p{margin-top:0;margin-bottom:10px;line-height:1.5}#projects .projects a{display:inline-block;margin-top:0;margin-bottom:18px;font-size:14px;line-height:1.5}
+
+/* Tighter wrap-options to project-gallery transition. */
+#coverage{padding-bottom:24px}#coverage>.wrap>.fine{margin-bottom:0}#projects{padding-top:28px}#projects>.wrap>.eyebrow{margin-bottom:10px}#projects>.wrap>h2{margin-top:0;margin-bottom:12px}#projects>.wrap>p{margin-top:0;margin-bottom:22px}
+
+/* Compact colour-change versus protection comparison. */
+#projects{padding-bottom:28px}#wrap-comparison{padding-top:28px;padding-bottom:36px}#wrap-comparison .split{gap:24px}#wrap-comparison .eyebrow{margin-bottom:10px}#wrap-comparison h2{margin-top:0;margin-bottom:0}#wrap-comparison p{margin-top:0;margin-bottom:16px}@media(max-width:800px){#wrap-comparison .split{gap:20px}}
+
+.price-table .pricing-included{margin:0;padding:20px 24px 0;color:#33d7f2;font-family:Outfit,sans-serif;font-size:22px;font-weight:800;line-height:1.3;text-shadow:0 0 16px #33d7f245;background:#030b12}
+
+.hero-price .hero-included{flex-basis:100%;color:#33d7f2;font-family:Outfit,sans-serif;font-size:20px;font-weight:800;line-height:1.35;text-shadow:0 0 16px #33d7f245}
+/* A more inviting, structured quote form. */
+#quote-form{position:relative;overflow:hidden;border:1px solid #33d7f275;background:radial-gradient(ellipse at 100% 0%,#12435466,transparent 45%),#030b12;box-shadow:0 20px 60px #0005,0 0 28px #33d7f208;padding:28px;border-radius:22px}
+#quote-form:before{content:'';position:absolute;top:0;left:28px;right:28px;height:3px;background:linear-gradient(90deg,#33d7f2,#33d7f200);box-shadow:0 0 20px #33d7f270}
+.quote-form-kicker{color:#73dcea;font-size:11px;letter-spacing:.16em;font-weight:700}.quote-form-heading{margin-bottom:24px}#quote-form .quote-form-heading h3{font-size:38px;line-height:1.1;letter-spacing:-.035em;margin:12px 0}#quote-form h3 span{color:#33d7f2}.quote-form-heading p{font-size:14px;line-height:1.5;color:#abc0cd;margin:0 0 16px}.quote-form-perks{display:flex;flex-wrap:wrap;gap:8px}.quote-form-perks span{padding:5px 9px;border:1px solid #33d7f22d;background:#33d7f209;border-radius:6px;font-size:11px;color:#c3eaf1}.quote-form-perks span:before{content:'✓';color:#33d7f2;margin-right:6px}
+#quote-form .fields{gap:16px;grid-template-columns:repeat(2,minmax(0,1fr))}#quote-form .full{grid-column:1/-1}.form-group-title{display:flex;align-items:center;gap:9px;color:#e5f6fa;font-size:14px;font-weight:700;border-top:1px solid #33d7f22b;padding-top:18px;margin-top:2px}.form-group-title span{display:grid;place-items:center;width:26px;height:26px;border-radius:7px;background:#33d7f215;color:#33d7f2;font-size:11px}#quote-form label{font-size:12px;font-weight:600;color:#bdd1dd}#quote-form input,#quote-form select,#quote-form textarea{width:100%;min-width:0;margin-top:7px;border:1px solid #45616f;background:#091923;border-radius:10px;padding:12px 13px;color:#f0f8fc;font-size:14px;transition:border-color .2s,box-shadow .2s}#quote-form input:focus,#quote-form select:focus,#quote-form textarea:focus{outline:0;border-color:#33d7f2;box-shadow:0 0 0 3px #33d7f218}#quote-form input::placeholder,#quote-form textarea::placeholder{color:#8099a9;font-weight:400}#quote-form textarea{min-height:105px;resize:vertical}#quote-form>.btn{background:linear-gradient(110deg,#33d7f2,#05bce6);color:#00141e;min-height:52px;font-weight:800;border:0;box-shadow:0 6px 24px #00c9ee24}#form-status:empty{display:none}@media(max-width:420px){#quote-form{padding:22px}#quote-form .fields{grid-template-columns:1fr}#quote-form .quote-form-heading h3{font-size:34px}}
+/* Compact installation process with illuminated step markers. */
+#wrap-process{padding-top:32px;padding-bottom:28px}#wrap-process .eyebrow{margin-bottom:10px}#wrap-process h2{margin-top:0;margin-bottom:22px}#wrap-process .steps{gap:14px}#wrap-process .steps article{position:relative;padding:20px;border-radius:16px;background:radial-gradient(ellipse at 0 0,#14445480,transparent 70%),linear-gradient(145deg,#0a1c28,#02080e);border:1px solid #33d7f250;box-shadow:0 8px 24px #0002;overflow:hidden}#wrap-process .steps article:after{content:'';position:absolute;top:0;left:20px;width:44px;height:2px;background:#33d7f2;box-shadow:0 0 14px #33d7f280}#wrap-process .num{display:inline-flex;align-items:center;justify-content:center;width:48px;height:48px;margin:0 0 14px;border-radius:13px;border:1px solid #33d7f28c;background:linear-gradient(140deg,#33d7f22b,#33d7f208);color:#60eaff;font-family:Outfit,sans-serif;font-size:27px;font-weight:800;line-height:1;letter-spacing:-.03em;box-shadow:inset 0 1px 0 #b0f6ff22,0 0 20px #33d7f216;text-shadow:0 0 13px #33d7f260}#wrap-process .steps h3{font-size:21px;line-height:1.2;margin:0 0 10px}#wrap-process .steps p{font-size:14px;line-height:1.6;margin:0;color:#b8cbd7}#wrap-process .steps article:hover{border-color:#33d7f2;background:radial-gradient(ellipse at 0 0,#18586c90,transparent 80%),#07131d}#quote{padding-top:28px}@media(max-width:520px){#wrap-process .steps{grid-template-columns:repeat(2,minmax(0,1fr))}#wrap-process .steps article{padding:16px}#wrap-process .steps h3{font-size:18px}#wrap-process .steps p{font-size:13px}}@media(max-width:360px){#wrap-process .steps{grid-template-columns:1fr}}
+/* Focused colour search panel. */
+#film-brands .colour-tools{position:relative;grid-template-columns:minmax(0,2fr) minmax(0,1fr) auto;gap:16px;padding:22px;border:1px solid #33d7f270;border-radius:18px;background:radial-gradient(ellipse at 0 0,#15495c70,transparent 70%),linear-gradient(120deg,#071620,#030b12);box-shadow:0 12px 30px #0002}.finder-heading{grid-column:1/-1;display:flex;align-items:center;gap:12px;margin-bottom:2px}.finder-icon{display:grid;place-items:center;flex:0 0 44px;height:44px;color:#40e1ff;background:#33d7f218;border:1px solid #33d7f26b;border-radius:12px;box-shadow:0 0 20px #33d7f218}.finder-icon svg{width:24px;height:24px}.finder-heading h3{font-size:24px;line-height:1.15;margin:0 0 5px;letter-spacing:-.025em}.finder-heading p{font-size:12px;color:#a5bfce;margin:0}.colour-tools label{font-weight:600;font-size:12px;letter-spacing:.02em}#film-brands .colour-tools input,#film-brands .colour-tools select{min-height:50px;border:1px solid #486572;border-radius:10px;background:#06131d;color:#eefaff;padding:12px 14px;font-size:14px;box-shadow:inset 0 2px 5px #0002}#film-brands .colour-tools input:focus,#film-brands .colour-tools select:focus{outline:0;border-color:#33d7f2;box-shadow:0 0 0 3px #33d7f21f}#colour-search::placeholder{color:#86a5b5}#film-brands #colour-reset{min-height:50px;padding:12px 18px;border-radius:10px;border:1px solid #33d7f24a;color:#7be7fa;background:#33d7f209;font-size:11px;letter-spacing:.07em}#film-brands #colour-reset:hover{background:#33d7f21a;border-color:#33d7f2}@media(max-width:800px){#film-brands .colour-tools{grid-template-columns:1fr 1fr;padding:18px}.colour-tools .finder-search{grid-column:1/-1}#film-brands #colour-reset{width:100%;justify-self:stretch}}@media(max-width:380px){.finder-heading h3{font-size:21px}#film-brands .colour-tools{gap:12px;padding:15px}}
+/* Centred warranty feature inspired by the PPF card. */
+.warranty-card{text-align:center;padding:32px 26px;background:radial-gradient(ellipse at 50% 0%,#12435266,transparent 65%),linear-gradient(150deg,#081e29,#030b12);border:1px solid #33d7f2;border-radius:22px;box-shadow:0 0 36px #33d7f218;align-self:start}.warranty-years{display:flex;flex-direction:column;align-items:center;margin:0 0 30px;font-family:Impact,'Arial Narrow',sans-serif;line-height:.85}.warranty-years strong{font-size:112px;color:#33d7f2;font-weight:900;letter-spacing:-.06em;text-shadow:0 0 26px #33d7f230}.warranty-years span{font-size:27px;font-weight:900;color:white;margin-top:6px}.warranty-card .eyebrow{font-size:11px;letter-spacing:.19em;margin-bottom:10px;color:#33d7f2}.warranty-card h3{font-family:Impact,'Arial Narrow',Outfit,sans-serif;font-size:31px;line-height:1.08;letter-spacing:-.025em;text-transform:uppercase;max-width:none;margin:0 0 24px;color:white}.warranty-card p{font-size:16px;line-height:1.7;margin:0 0 16px;color:#ecf5fa}.warranty-card .film-warranty-copy{font-size:14px;color:#b9ceda}.warranty-card .btn{display:flex;justify-content:center;align-items:center;width:100%;min-height:50px;margin-top:28px;border-radius:999px;background:#2dd1ec;color:#00121c;font-size:11px;font-weight:700;letter-spacing:.16em;box-shadow:0 0 25px #33d7f21a}.warranty-card .pricing-pending{font-size:10px;line-height:1.4;margin:14px 0 0;color:#819ba9}@media(max-width:800px){.warranty-card{padding:32px 26px}.warranty-card .btn{width:100%}}
+
+#projects article[hidden]{display:none}.projects-more{text-align:center;margin-top:24px}.projects-more .btn{min-width:240px;border-color:#33d7f2;color:#55def4;background:#33d7f20b}.projects-more p{font-size:12px;color:#94afbf;margin:10px 0 0}
+
+/* Shorter, uniform project photos: reduce foreground below vehicles. */
+#projects .projects img{aspect-ratio:1/1;height:auto;object-fit:cover;object-position:center 36%}
+
+/* Lift the CLS within its square frame while retaining the shop sign. */
+#projects .projects img[src*='DOtxsQKkqF3']{object-position:center 48%}
+
+/* Tighter project-card captions. */
+#projects .projects h3,#projects .projects p,#projects .projects a{margin-left:16px;margin-right:16px}#projects .projects h3{margin-top:12px;margin-bottom:5px;line-height:1.18}#projects .projects p{margin-top:0;margin-bottom:7px;line-height:1.4}#projects .projects a{margin-top:0;margin-bottom:12px;line-height:1.4}
+/* Compact, polished FAQ accordion. */
+#quote{padding-bottom:28px}#faq{padding-top:28px;padding-bottom:36px}#faq .eyebrow{margin-bottom:10px}#faq h2{margin-top:0;margin-bottom:20px}#faq details{margin:8px 0;padding:0 18px;border:1px solid #33d7f237;border-radius:12px;background:linear-gradient(110deg,#0a1c28,#030b12);transition:border-color .2s,background .2s}#faq summary{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px 0;font-size:15px;line-height:1.4;list-style:none;cursor:pointer}#faq summary::-webkit-details-marker{display:none}#faq summary::after{content:'+';display:grid;place-items:center;flex:0 0 26px;height:26px;border:1px solid #33d7f253;border-radius:8px;background:#33d7f20c;color:#41dff6;font-size:21px;font-weight:400;line-height:1}#faq details:hover{border-color:#33d7f28c}#faq details[open]{border-color:#33d7f2;background:linear-gradient(110deg,#0d2938,#06121c);box-shadow:0 0 20px #33d7f209}#faq details[open] summary{color:#71e7f9}#faq details[open] summary::after{content:'−';background:#33d7f21c}#faq details p{border-top:1px solid #33d7f223;padding:12px 0 16px;margin:0;font-size:14px;line-height:1.65;color:#bcd0dc}#faq summary:focus-visible{outline:2px solid #33d7f2;outline-offset:3px;border-radius:6px}
+
+/* Seamless horizontal studio-benefit ticker. */
+.trust{display:block;overflow:hidden;padding-block:18px;font-size:14px;mask-image:linear-gradient(90deg,transparent,#000 3%,#000 97%,transparent)}
+.trust-track{display:flex;width:max-content;animation:trust-marquee 24s linear infinite}
+.trust-group{display:flex;align-items:center;flex-shrink:0;gap:40px;padding-right:40px}
+.trust span{flex:0 0 auto;white-space:nowrap}
+.trust:hover .trust-track{animation-play-state:paused}
+@keyframes trust-marquee{to{transform:translateX(-50%)}}
+@media(prefers-reduced-motion:reduce){.trust{mask-image:none}.trust-track{animation:none;width:auto}.trust-group{flex-wrap:wrap;gap:10px 24px;padding:0}.trust-group[aria-hidden]{display:none}}
+
+/* More compact pricing introduction. */
+#wrap-pricing{padding-top:32px}#wrap-pricing .eyebrow{margin-bottom:10px}#wrap-pricing h2{margin-top:8px;margin-bottom:14px}#wrap-pricing .lead{margin-top:0;margin-bottom:0;line-height:1.55}#wrap-pricing .pricing-layout{margin-top:24px}
+
+
+/* Compact transition into the colour collection. */
+#wrap-pricing{padding-bottom:30px}#film-brands{padding-top:30px}#film-brands .eyebrow{margin-bottom:10px}#film-brands h2{margin-top:8px;margin-bottom:16px}#film-brands .lead{margin-top:0;margin-bottom:0;line-height:1.55}#film-brands .brand-picker{margin-top:20px}
+
+
+/* Tighter colour-search panel while retaining comfortable controls. */
+#film-brands .colour-tools{padding:16px;gap:12px;margin-block:18px}#film-brands .finder-heading{gap:10px;margin-bottom:0}#film-brands .finder-icon{flex-basis:38px;height:38px;border-radius:10px}#film-brands .finder-heading h3{margin-bottom:3px}#film-brands .colour-tools label{gap:4px}#film-brands .colour-tools input,#film-brands .colour-tools select{margin-top:2px;min-height:46px;padding:10px 12px}#film-brands #colour-reset{min-height:46px;padding:10px 16px}
+
+
+/* Compact warranty card, matching the PPF card proportions. */
+.warranty-card{width:100%;max-width:400px;justify-self:center;padding:26px 24px;border-radius:20px}.warranty-years{margin-bottom:22px}.warranty-years strong{font-size:92px}.warranty-years span{font-size:23px}.warranty-card h3{font-size:27px;margin-bottom:18px}.warranty-card p{font-size:15px;line-height:1.6;margin-bottom:12px}.warranty-card .film-warranty-copy{font-size:13px}.warranty-card .btn{margin-top:22px;min-height:46px}.warranty-card .pricing-pending{margin-top:12px}
+
+/* Compact brand rows grouped by film construction. */
+#film-brands .brand-picker{grid-template-columns:repeat(6,minmax(0,1fr));gap:12px}
+#brand-picker .brand-group-heading{grid-column:1/-1;margin:6px 0 0;color:#73dcea;font-size:12px;letter-spacing:.14em;text-transform:uppercase}
+#brand-picker .calendered-brand{grid-column:span 3}
+#brand-picker .cast-brand{grid-column:span 2}
+#brand-picker button:not(:first-child){min-height:0;padding:0 0 10px;border-radius:13px}
+#brand-picker .brand-stage{height:70px;margin-bottom:9px;padding:12px 16px}
+#brand-picker .brand-stage img{height:46px;max-width:180px}
+#brand-picker button:not(:first-child)>span{padding:0 12px;font-size:16px;line-height:1.2}
+#brand-picker .brand-total{padding:0 12px;font-size:11px;margin-top:4px}
+#brand-picker button:not(:first-child)[aria-pressed=true]::after{right:7px;bottom:8px;width:16px;height:16px;line-height:16px;font-size:11px}
+@media(max-width:520px){#film-brands .brand-picker{gap:8px}#brand-picker .brand-stage{height:60px;padding:10px}#brand-picker .brand-stage img{height:40px}#brand-picker button:not(:first-child)>span{padding:0 8px;font-size:13px}#brand-picker .brand-total{padding:0 8px;font-size:10px}}
+
+/* Further compact the colour finder. */
+#film-brands .colour-tools{padding:12px 14px;gap:8px;margin-block:14px}#film-brands .finder-heading{gap:9px}#film-brands .finder-heading h3{font-size:22px;margin-bottom:2px}#film-brands .finder-icon{flex-basis:34px;height:34px}#film-brands .colour-tools label{gap:2px}#film-brands .colour-tools input,#film-brands .colour-tools select{min-height:44px;padding:9px 12px;margin-top:0}#film-brands #colour-reset{min-height:44px;padding:9px 14px}
+
+/* Compact colour-card metadata: finish left, code right. */
+.colour-card .colour-body{padding:12px 14px}
+.colour-card .colour-body h3{margin:6px 0 8px}
+.colour-card .colour-meta{display:flex;justify-content:space-between;align-items:baseline;gap:8px;margin:0 0 10px;font-size:13px;line-height:1.35;color:#c4d0da}
+.colour-card .colour-meta .colour-code{font-size:13px;text-align:right}
+.colour-card .colour-meta>span{min-width:0;overflow-wrap:anywhere}
+.colour-card .colour-body button{min-height:40px;padding:8px 14px}
+
+/* Tuck the all-brands control beneath the introduction on the right. */
+#film-brands .brand-picker{margin-top:10px;row-gap:8px}#brand-picker>button:first-child{justify-self:end;min-height:40px;padding:7px 18px;margin:0}#brand-picker .brand-group-heading{margin-top:2px}
+
+/* Align all-brands control with the second heading line and card edge. */
+.colour-title-row{display:flex;align-items:flex-end;justify-content:space-between;gap:12px;margin-bottom:16px}
+#film-brands .colour-title-row h2{margin-bottom:0}
+#all-brands-slot{flex:0 0 auto}
+#all-brands-slot button{border:1px solid #33d7f2;border-radius:30px;background:#123341;color:#fff;padding:8px 18px;min-height:40px;font:600 14px Arial,sans-serif;cursor:pointer}
+#all-brands-slot button[aria-pressed=true]{box-shadow:inset 0 0 0 1px #33d7f2}
+#brand-picker button.calendered-brand,#brand-picker button.cast-brand{justify-self:stretch}
+@media(max-width:420px){#all-brands-slot button{font-size:11px;padding:8px 10px}.colour-title-row{gap:8px}#film-brands .colour-title-row h2{font-size:28px}}
+
+#wrap-pricing>.wrap>.warranty-card{margin:0 auto 30px}#wrap-pricing .pricing-layout{grid-template-columns:minmax(0,1fr)}
+
+/* Compact pricing rows with detailed metallic vehicle illustrations. */
+.price-table caption{padding:17px 22px 16px;font-size:25px}
+.price-table thead th{padding-top:9px;padding-bottom:9px}
+.price-table tbody th,.price-table tbody td{padding-top:10px;padding-bottom:10px}
+.vehicle-icon{height:42px;border-bottom:0;background:radial-gradient(ellipse at 50% 80%,#35d7f220,transparent 70%);filter:drop-shadow(0 3px 4px #0008)}
+.vehicle-class>span:last-child{line-height:1.3}
+.price-table tbody td{text-shadow:0 0 12px #33d7f22b}
+.price-table .pricing-included{padding:15px 22px 0;font-size:20px}
+.price-table .pricing-note{padding:12px 22px 16px;line-height:1.65}
+@media(max-width:420px){.price-table caption{padding:16px;font-size:22px}.price-table .pricing-included{padding:14px 14px 0;font-size:18px}.price-table .pricing-note{padding:10px 14px 14px}.vehicle-class>span:last-child{font-size:15px}}
+/* Inline quote actions replace the pricing footers on all wrap options. */
+#coverage .wrap-option ul{border-bottom:1px solid #33d7f233;padding-bottom:10px;margin-bottom:0}
+#coverage .wrap-option .option-last{display:flex;align-items:center;gap:10px}
+#coverage .wrap-option .option-last>span{flex:1;min-width:0}
+#coverage .wrap-option .option-last .btn{flex:0 0 auto;min-height:36px;padding:8px 14px;font-size:10px;letter-spacing:.1em;margin:0}
+#coverage .wrap-option{padding-bottom:14px}
+@media(max-width:420px){#coverage .wrap-option .option-last{gap:6px}#coverage .wrap-option .option-last .btn{padding:8px 10px;font-size:9px}}
+/* Compact contact details at the end of the page. */
+#quote .quote-layout{display:block;max-width:760px}
+#contact-summary{padding:24px 0;border-top:1px solid #33d7f233}
+#contact-summary .eyebrow{margin-bottom:8px}
+#contact-summary h2{font-size:30px;margin:0 0 12px}
+#contact-summary h2 br{display:none}
+#contact-summary h2 br:after{content:' '}
+#contact-summary p{margin:8px 0;font-size:14px;line-height:1.55;max-width:760px}
+#contact-summary ul{margin:10px 0;padding-left:18px;color:#b9ceda;font-size:13px;line-height:1.6}
+#contact-summary li{margin:3px 0}
+#contact-summary .fine{font-size:11px}
+/* Tighter quote form while preserving comfortable input targets. */
+#quote-form{padding:22px}
+#quote-form .quote-form-heading{margin-bottom:16px}
+#quote-form .quote-form-heading h3{margin:8px 0;font-size:34px}
+#quote-form .quote-form-heading p{margin-bottom:10px}
+#quote-form .fields{gap:10px 14px}
+#quote-form .form-group-title{padding-top:12px;margin-top:0;gap:8px}
+#quote-form .form-group-title span{width:24px;height:24px}
+#quote-form input,#quote-form select,#quote-form textarea{margin-top:4px;padding:9px 12px}
+#quote-form input,#quote-form select{height:44px}
+#quote-form textarea{min-height:80px;height:80px}
+#quote-form>.btn{min-height:46px;margin-top:14px;padding:11px 18px}
+@media(max-width:420px){#quote-form{padding:18px}#quote-form .quote-form-heading h3{font-size:30px}}
+/* Compact quote banner. */
+.band{padding:26px 0;margin:12px auto}
+.band .wrap{gap:18px}
+.band h2{margin:0 0 10px}
+.band p{margin:0;line-height:1.5}
+.band .btn{padding:12px 22px;min-height:44px}
+/* Neon PPF protection badge beside the comparison heading. */
+#wrap-comparison .comparison-heading{display:flex;align-items:flex-start;justify-content:space-between;gap:16px}
+#wrap-comparison .comparison-heading>div{min-width:0}
+#wrap-comparison .ppf-badge{width:82px;height:92px;flex:0 0 82px;color:#33d7f2;filter:drop-shadow(0 0 9px #33d7f255)}
+@media(max-width:420px){#wrap-comparison .comparison-heading{gap:10px}#wrap-comparison .ppf-badge{width:60px;height:68px;flex-basis:60px}}
+/* Slightly tighter FAQ rows and heading spacing. */
+#faq h2{margin-bottom:16px}
+#faq details{margin:6px 0;padding:0 16px}
+#faq summary{padding:10px 0;min-height:46px;gap:12px}
+#faq summary::after{flex-basis:24px;height:24px;font-size:20px;border-radius:7px}
+#faq details p{padding:10px 0 12px}
+/* More compact wrap-option cards. */
+#coverage .coverage{gap:12px}
+#coverage .wrap-option{padding:13px 16px 10px}
+#coverage .wrap-option .option-top{margin-bottom:6px}
+#coverage .wrap-option .option-icon{width:30px;height:30px}
+#coverage .wrap-option h3{margin-bottom:6px}
+#coverage .wrap-option p{margin-bottom:5px;line-height:1.4}
+#coverage .wrap-option li{margin:2px 0;line-height:1.4}
+#coverage .wrap-option ul{padding-bottom:6px}
+/* Equal bullet-row spacing, including the inline quote-action row. */
+#coverage .wrap-option li{min-height:36px;display:flex;align-items:center;margin:0}
+#coverage .wrap-option li:before{top:50%;transform:translateY(-50%)}
+/* Slightly shallower, consistently sized project photos. */
+#projects .projects img{aspect-ratio:1.22 / 1;height:auto}
+
+/* Centre the vehicles within the shallower project frames. */
+#projects .projects img{object-position:center 65%}
+#projects .projects img[src*='DOtxsQKkqF3']{object-position:center 65%}
+#projects .projects img[src*='DZqr-WAmsiw'],
+#projects .projects img[src*='DURl5RYEt4k'],
+#projects .projects img[src*='DWpm1Vkmh4F'],
+#projects .projects img[src*='Dd45atUD1Gq']{object-position:center 40%}
+/* Tighter warranty card and transition into pricing. */
+#wrap-pricing{padding-top:22px}
+#wrap-pricing>.wrap>.warranty-card{padding:20px 24px;margin-bottom:22px}
+.warranty-card .warranty-years{margin-bottom:16px}
+.warranty-card .warranty-years strong{font-size:84px}
+.warranty-card h3{margin-bottom:14px}
+.warranty-card p{margin-bottom:10px;line-height:1.5}
+.warranty-card .btn{margin-top:16px}
+.warranty-card .pricing-pending{margin-top:10px;margin-bottom:0}
+/* Delayed floating booking shortcut. */
+#floating-booking[hidden]{display:none}
+#floating-booking{position:fixed;bottom:calc(24px + env(safe-area-inset-bottom));left:50%;transform:translateX(-50%);z-index:100;animation:booking-enter .25s ease-out}
+#floating-booking>.btn{min-width:164px;min-height:52px;background:#05c9ed;color:#00151e;border:0;box-shadow:0 6px 30px #00c9ee45;font-size:12px;letter-spacing:.15em}
+.booking-dismiss{position:absolute;right:-15px;top:-31px;width:32px;height:32px;border-radius:50%;border:1px solid #ffffff38;background:#02070b;color:white;font-size:24px;line-height:1;cursor:pointer}
+@keyframes booking-enter{from{opacity:0;margin-bottom:-8px}to{opacity:1;margin-bottom:0}}
+@media(prefers-reduced-motion:reduce){#floating-booking{animation:none}}
+/* Match the PPF page's centred, pulsing booking reminder. */
+#floating-booking{top:50%;bottom:auto;left:50%;transform:translate(-50%,-50%);animation:none}
+#floating-booking>.btn{min-width:0;height:60px;min-height:60px;padding:0 46px;background:#01c8f9;font-family:Inter,system-ui,sans-serif;font-size:13.616px;font-weight:600;letter-spacing:2.517px;border-radius:9999px;animation:ppf-book-pulse 2.4s ease-in-out infinite}
+#floating-booking .booking-dismiss{right:-32px;top:-32px;width:36px;height:36px;background:#000c;border-color:#fff3;font-size:20px;display:flex;align-items:center;justify-content:center;padding:0}
+@keyframes ppf-book-pulse{0%,100%{transform:scale(1);box-shadow:0 0 20px #01c8f933}50%{transform:scale(1.045);box-shadow:0 0 38px #01c8f977}}
+@media(prefers-reduced-motion:reduce){#floating-booking>.btn{animation:none;box-shadow:0 0 20px #01c8f933}}
+/* Reduce option-card height while keeping evenly spaced bullet rows. */
+#coverage .wrap-option{padding:10px 16px 8px}
+#coverage .wrap-option .option-top{margin-bottom:4px}
+#coverage .wrap-option .option-icon{width:28px;height:28px}
+#coverage .wrap-option h3{margin-bottom:5px}
+#coverage .wrap-option p{margin-bottom:3px}
+#coverage .wrap-option li{min-height:32px}
+#coverage .wrap-option .option-last .btn{min-height:32px;padding-top:6px;padding-bottom:6px}
+#coverage .wrap-option ul{padding-bottom:4px}
