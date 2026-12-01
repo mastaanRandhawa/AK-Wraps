@@ -151,7 +151,7 @@ export function ServiceCarousel({
                   cardRefs.current[index] = el;
                 }}
                 variant="service"
-                to={service.id === "ppf" ? "/services/paint-protection-film/" : service.quoteLink ? `/contact?service=${encodeURIComponent(service.title)}#booking-form` : undefined}
+                to={service.id === "ppf" ? "/services/paint-protection-film/" : service.id === "vinyl-wraps" ? "/services/car-wraps/" : service.quoteLink ? `/contact?service=${encodeURIComponent(service.title)}#booking-form` : undefined}
                 image={service.image}
                 imageFallback={service.imageFallback}
                 alt={service.title}
