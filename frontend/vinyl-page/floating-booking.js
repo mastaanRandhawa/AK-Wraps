@@ -6,7 +6,7 @@
     window.clearTimeout(timer);
     booking.hidden = true;
     if (!dismissed && !document.hidden) {
-      timer = window.setTimeout(() => { booking.hidden = false; }, 3500);
+      timer = window.setTimeout(() => { if (window.matchMedia('(max-width:560px)').matches && document.querySelector('.hero').getBoundingClientRect().bottom > 0) return; booking.hidden = false; }, 3500);
     }
   };
   const dismiss = () => {
@@ -25,3 +25,4 @@
   booking.querySelector('a').addEventListener('click', dismiss);
   restart();
 })();
+

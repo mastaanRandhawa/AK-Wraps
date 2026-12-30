@@ -18,21 +18,55 @@ main>section:not(.hero),#film-brands,#wrap-pricing{background:transparent}
 /* Phone comparison grids */
 @media (max-width: 760px) {
   #coverage .wrap, #projects .wrap, #film-brands .wrap { width:100%; padding-inline:clamp(10px,3vw,16px); }
-  #coverage .coverage, #projects .projects, #film-brands .colour-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:10px; }
+  #coverage .coverage { display:grid; grid-template-columns:minmax(0,1fr); gap:10px; }
+  #projects .projects, #film-brands .colour-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:10px; }
   #coverage .wrap-option, #projects .projects article, #film-brands .colour-card { min-width:0; overflow-wrap:anywhere; }
-  #coverage .wrap-option { padding:12px 10px; display:flex; flex-direction:column; }
-  #coverage .wrap-option .option-top { gap:4px; flex-wrap:wrap; }
-  #coverage .wrap-option .option-badge { font-size:9px; letter-spacing:.06em; padding:4px 6px; }
-  #coverage .wrap-option h3 { font-size:clamp(15px,4.2vw,19px); line-height:1.2; letter-spacing:0; margin:6px 0; }
-  #coverage .wrap-option p, #coverage .wrap-option li { font-size:14px; line-height:1.4; }
-  #coverage .wrap-option ul { display:flex; flex-direction:column; flex:1; gap:8px; margin:8px 0 0; padding:0; }
-  #coverage .wrap-option li { padding-left:15px; }
-  #coverage .wrap-option .option-last { display:flex; flex-direction:column; align-items:stretch; flex:1; padding:0; gap:12px; }
-  #coverage .wrap-option .option-last:before { display:none; }
-  #coverage .wrap-option .option-last>span { flex:0 0 auto; padding-left:15px; position:relative; }
-  #coverage .wrap-option .option-last>span:before { content:'✓'; position:absolute; left:0; color:var(--cyan); }
-  #coverage .wrap-option .option-last .btn { width:100%; margin:auto 0 0; min-height:44px; padding:8px 3px; white-space:normal; letter-spacing:.04em; }
+  #coverage .wrap-option { padding:10px 14px 7px; }
+  #coverage .wrap-option .option-top { margin-bottom:4px; }
+  #coverage .wrap-option .option-badge { font-size:9px; letter-spacing:.06em; padding:3px 6px; }
+  #coverage .wrap-option h3 { font-size:clamp(15px,4.2vw,19px); line-height:1.15; letter-spacing:0; margin:4px 0; }
+  #coverage .wrap-option p, #coverage .wrap-option li { font-size:14px; line-height:1.32; }
+  #coverage .wrap-option ul { margin:4px 0 0; padding:0; }
+  #coverage .wrap-option li { min-height:26px; padding-left:15px; }
+  #coverage .wrap-option .option-last { flex-wrap:wrap; gap:6px; padding-block:0; border-bottom:0; }
+  #coverage .wrap-option .option-last>span { flex:1 1 130px; }
+  #coverage .wrap-option .option-last .btn { min-height:44px; margin:0; padding:7px 10px; font-size:10px; letter-spacing:.04em; }
+  @media (max-width:479px) {
+    #coverage .wrap-option .option-last { margin-top:-5px; }
+    #coverage .wrap-option .option-last .btn { min-height:36px; }
+  }
+  @media (min-width:480px) {
+    #coverage .wrap-option li:nth-last-child(2) { padding-right:135px; }
+    #coverage .wrap-option .option-last { margin-top:-9px; }
+  }
   #projects .projects img { width:100%; height:auto; aspect-ratio:4/3; object-fit:cover; }
   #projects .projects article { display:flex; flex-direction:column; padding:0; overflow:hidden; }
   #projects .projects a { margin-top:auto; min-height:44px; display:flex; align-items:center; }
+}
+
+/* Keep the wider hero composition on portrait phones. */
+@media (max-width: 560px) {
+  html { -webkit-text-size-adjust:100%; text-size-adjust:100%; }
+  .hero .wrap { padding:calc(var(--navbar-offset) + 14px) 4vw 32px !important; width:100%; }
+  .hero .eyebrow { font-size:11px; letter-spacing:.15em; }
+  .hero h1 { font-size:clamp(26px,8.6vw,42px); letter-spacing:-.035em; line-height:1.03; margin:16px 0 18px; }
+  .hero .intro { font-size:clamp(14px,3.65vw,16px); line-height:1.55; margin:0; }
+  .hero .hero-price { margin-top:18px; padding-left:12px; gap:5px 10px; }
+  .hero .hero-price small { font-size:clamp(9px,2.7vw,12px); letter-spacing:.08em; }
+  .hero .hero-price strong { font-size:clamp(26px,8.4vw,39px); }
+  .hero .hero-price span { flex-basis:100%; font-size:13px; line-height:1.45; }
+  .hero .hero-price .hero-included { font-size:clamp(13px,3.9vw,18px); }
+  .hero .actions { display:grid; grid-template-columns:1.45fr 1fr; gap:8px; margin-top:18px; }
+  .hero .actions .btn { padding:10px 3px; min-height:46px; font-size:clamp(9px,2.65vw,12px); letter-spacing:.055em; line-height:1.25; text-align:center; justify-content:center; }
+  .hero .hero-note { margin:16px 0 0; font-size:clamp(10px,3.05vw,14px); }
+  .hero .award { margin-top:18px; padding:14px 12px; gap:9px; line-height:1.45; }
+  .hero .award strong { font-size:14px; }
+  .hero .award-detail,.hero .award-link { font-size:13px; }
+  .hero img { object-position:61% center; }
+}
+@media (max-width:560px) {
+  #floating-booking { top:auto; bottom:calc(16px + env(safe-area-inset-bottom)); transform:translateX(-50%); }
+  #floating-booking>.btn { white-space:nowrap; padding:10px 20px; min-height:46px; }
+  .hero .award-link { font-size:clamp(11px,3vw,13px); }
+  .hero .award svg { width:22px; }
 }
