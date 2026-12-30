@@ -1,0 +1,90 @@
+[
+  {
+    "id": "audi",
+    "name": "Audi"
+  },
+  {
+    "id": "bentley",
+    "name": "Bentley"
+  },
+  {
+    "id": "bmw",
+    "name": "BMW"
+  },
+  {
+    "id": "cadillac",
+    "name": "Cadillac"
+  },
+  {
+    "id": "chevrolet",
+    "name": "Chevrolet"
+  },
+  {
+    "id": "commercial",
+    "name": "Commercial"
+  },
+  {
+    "id": "dodge",
+    "name": "Dodge & Chrysler"
+  },
+  {
+    "id": "ferrari",
+    "name": "Ferrari"
+  },
+  {
+    "id": "ford",
+    "name": "Ford"
+  },
+  {
+    "id": "gmc",
+    "name": "GMC"
+  },
+  {
+    "id": "infiniti",
+    "name": "Infiniti"
+  },
+  {
+    "id": "jeep",
+    "name": "Jeep"
+  },
+  {
+    "id": "lamborghini",
+    "name": "Lamborghini"
+  },
+  {
+    "id": "lexus",
+    "name": "Lexus"
+  },
+  {
+    "id": "mercedes-amg",
+    "name": "Mercedes-Benz & AMG"
+  },
+  {
+    "id": "porsche",
+    "name": "Porsche"
+  },
+  {
+    "id": "range-rover",
+    "name": "Range Rover"
+  },
+  {
+    "id": "rolls-royce",
+    "name": "Rolls-Royce"
+  },
+  {
+    "id": "subaru",
+    "name": "Subaru"
+  },
+  {
+    "id": "tesla",
+    "name": "Tesla"
+  },
+  {
+    "id": "toyota",
+    "name": "Toyota"
+  },
+  {
+    "id": "volkswagen",
+    "name": "Volkswagen"
+  }
+]

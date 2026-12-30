@@ -1,5 +1,6 @@
 import fs from 'node:fs';
 const pages = JSON.parse(fs.readFileSync('src/content/search-pages.json', 'utf8').replace(/^\uFEFF/, ''));
+const albums = JSON.parse(fs.readFileSync('src/content/albums.json','utf8'));
 const template = fs.readFileSync('dist/index.html', 'utf8');
 const ppfOffer = JSON.parse(fs.readFileSync('src/content/ppf-offer.json', 'utf8'));
 const escape = s => s.replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -45,7 +46,7 @@ const routePages = [
  ['privacy','Privacy policy'], ['terms','Terms of service'], ['merchandise','Limited Edition Collection'],
  ['cart','Shopping cart'], ['checkout','Checkout'],
  ...[1,2,3,4,5].map(n => [`merchandise/${n}`, ['Lamborghini Aventador SVJ shirt','Ferrari F12 Berlinetta shirt','Mercedes-AMG GT shirt','Porsche GT3 RS shirt','Full shirt collection'][n-1]]),
- ...[...new Set(JSON.parse(fs.readFileSync('src/content/vehicle-projects.json','utf8')).map(p=>p.brand))].map(b=>[`gallery/brands/${b}`,`${b.replaceAll('-',' ')} vehicle projects`]),
+ ...[...new Set(JSON.parse(fs.readFileSync('src/content/vehicle-projects.json','utf8')).map(p=>p.brand))].map(b=>[`gallery/brands/${b}`,`${albums.find(a=>a.id===b).name} vehicle projects in Delta, BC`]),
 ];
 for (const [path,title] of routePages) {
  const privatePage = /^(cart|checkout|merchandise\/)/.test(path);
@@ -71,7 +72,8 @@ for (const [route] of routePages) {
  let html = fs.readFileSync(file, 'utf8');
  let content = '';
  if (route === 'about') content = `<section><h2>${escape(about.heading)}</h2>${about.paragraphs.map(p=>`<p>${escape(p)}</p>`).join('')}</section>`;
- if (route === 'gallery') content = projectList(projects);
+ if (route === 'gallery') content = '<nav aria-label="Project albums"><h2>Browse by vehicle make</h2>'+albums.map(a=>'<a href="/gallery/brands/'+a.id+'/">'+escape(a.id==='commercial'?'Commercial vehicles':a.name)+'</a>').join(' · ')+'</nav>'+projectList(projects);
+ if (route === 'contact') content = '<h2>Visit our Delta studio</h2><address>6165 BC-17A, Delta, BC V4K 4E2</address><a href="https://www.google.com/maps/search/?api=1&amp;query=6165+BC-17A+Delta+BC+V4K+4E2">Directions</a> · <a href="tel:+12364125010">Call the studio</a> · <a href="mailto:ak.wraps.customs@gmail.com">ak.wraps.customs@gmail.com</a><p>For a quote, include the year, make, model, service and photos of the vehicle.</p>';
  if (route.startsWith('gallery/brands/')) content = projectList(projects.filter(p=>p.brand === route.split('/').at(-1)));
  if (route === 'services') content = `<section><h2>Choose a service</h2>${pages.filter(p=>p.slug !== 'service-areas').map(p=>`<article><h3><a href="/services/${p.slug}">${escape(p.title)}</a></h3><p>${escape(p.intro)}</p></article>`).join('')}</section>`;
  if (route === 'services') {
@@ -175,8 +177,17 @@ function normalizeDocuments(directory) {
   if (entry.isDirectory()) normalizeDocuments(file);
   else if (entry.name.endsWith('.html') || entry.name === 'sitemap.xml') {
    const html = fs.readFileSync(file, 'utf8');
-   fs.writeFileSync(file, html.replace(/https:\/\/akwraps\.ca(?:\/[^\s"<>?#]*)?(?:#[^\s"<>]*)?/g, normalizePublicPageUrl));
+   fs.writeFileSync(file, html.replace(/href="(\/(?!\/)[^"?#]+)([?#][^"]*)?"/g, (original, path, suffix) =>
+     fs.existsSync('dist'+path+'/index.html') && !path.endsWith('/') ? 'href="'+path+'/'+(suffix||'')+'"' : original
+   ).replace(/https:\/\/akwraps\.ca(?:\/[^\s"<>?#]*)?(?:#[^\s"<>]*)?/g, normalizePublicPageUrl));
   }
  }
 }
 normalizeDocuments('dist');
+for(const page of pages){
+ const matches=stories.filter(story=>story.guides.includes(page.slug));
+ if(!matches.length) continue;
+ const file='dist/services/'+page.slug+'/index.html';
+ const links=matches.map(story=>'<a href="/projects/'+story.slug+'/">'+escape(story.heading)+'</a>').join(' · ');
+ fs.writeFileSync(file,fs.readFileSync(file,'utf8').replace('</main>','<nav aria-label="Case studies">'+links+'</nav></main>'));
+}

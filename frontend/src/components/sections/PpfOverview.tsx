@@ -1,3 +1,4 @@
+import { CaseStudyLinks } from "@/components/sections/CaseStudyLinks";
 import { useState } from "react";
 import { Link } from "react-router-dom";
 import { Layers, ShieldCheck, Sparkles, Shield, ThermometerSun, Umbrella, Eye, Droplets, Car, PanelsTopLeft, Diamond, ScanLine, Flashlight, Sun } from "lucide-react";
@@ -169,6 +170,7 @@ export function PpfOverview({ faq, coverageOptions }: { coverageOptions: {id?: s
     </div>
     <ContactCta variant="contact" offerMessage={enquire} offerExtras={extras}/>
     <div className="container-padding mx-auto max-w-6xl pb-14">
+      <CaseStudyLinks slug={"paint-protection-film"} />
       <section id="ppf-faq" className="mt-14 scroll-mt-28"><h2 className="mb-5 text-3xl font-bold">Car paint protection film questions</h2>{faq.map(item=><details key={item.question} className="border-b border-white/15 py-4"><summary className="cursor-pointer font-semibold">{item.question}</summary><p className="mt-3 max-w-3xl leading-relaxed text-white/70">{item.answer}</p></details>)}<p className="mt-5"><Link className="text-accent underline" to="/projects/ferrari-f12-berlinetta-wrap-ppf/">See a completed PPF job on our Ferrari F12</Link></p></section>
     </div>
 

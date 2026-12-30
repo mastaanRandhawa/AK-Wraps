@@ -9,7 +9,7 @@ export function BrandAlbumPage() {
   const { brandId: selected } = useParams();
   const currentBrand = [...vehicleBrands, ...additionalBrands].find(b => b.id === selected);
   const filtered = projects.filter(p => p.brand === selected).sort((a,b) => Number(b.amg)-Number(a.amg));
-  usePageMeta({ title: currentBrand ? currentBrand.name + " Album" : "Album not found", description: "Explore vehicle projects completed at AK Wraps & Customs." });
+  usePageMeta({ title: currentBrand ? currentBrand.name + " vehicle projects in Delta, BC" : "Album not found", description: currentBrand ? `Explore ${currentBrand.name} projects at AK Wraps & Customs in Delta, BC, including ${filtered[0]?.title ?? "custom finishes"}. Request a quote for your vehicle.` : undefined });
   if (!currentBrand) return <Section className="mt-[var(--navbar-offset)]"><h1 className="text-3xl">Album not found</h1><Link to="/#vehicle-brands" className="mt-6 inline-block text-accent">Back to brands</Link></Section>;
   return <Section className="mt-[var(--navbar-offset)]">
     <Link to="/#vehicle-brands" className="inline-block rounded py-2 text-sm text-accent focus-visible:outline-2 focus-visible:outline-accent">← Back to all brands</Link>
@@ -39,5 +39,6 @@ export function BrandAlbumPage() {
         <p className="mt-6 text-xs text-white/40">Projects from our Instagram archive, starting July 3, 2024. Some vehicles appear across multiple service visits.</p>
       </div>
 
+    <nav className="mt-8 flex flex-wrap gap-6 text-accent"><a href="/gallery/">All projects</a><a href="/services/">Compare services</a><a href="/contact/#booking-form">Request a quote</a></nav>
   </Section>;
 }

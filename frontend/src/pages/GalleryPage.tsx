@@ -1,3 +1,4 @@
+import albums from "@/content/albums.json";
 import { HeroSection } from "@/components/hero/HeroSection";
 import { BeforeAfterShowcase } from "@/components/sections/BeforeAfterShowcase";
 import { PortfolioGrid } from "@/components/sections/PortfolioGrid";
@@ -20,6 +21,12 @@ export function GalleryPage() {
         badge="Our Work"
       />
 
+      <nav aria-label="Project albums" className="container-padding mx-auto max-w-6xl pt-10">
+        <h2 className="text-2xl font-semibold">Browse by vehicle make</h2>
+        <div className="mt-4 flex flex-wrap gap-x-5">
+          {albums.map(({id,name}) => <a key={id} className="py-3 text-sm text-accent hover:underline" href={`/gallery/brands/${id}/`}>{id === "commercial" ? "Commercial vehicles" : name}</a>)}
+        </div>
+      </nav>
       <PortfolioGrid showCta={false} enableFilter />
 
       <InstagramCarousel showHeading />

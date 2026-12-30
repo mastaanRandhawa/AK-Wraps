@@ -142,6 +142,10 @@
     ],
     "faq": [
       {
+        "question": "Which panels should I protect first for highway driving?",
+        "answer": "Start with the front bumper, hood, front fenders and mirror caps. If your tyres throw gravel along the sides, ask about rocker panels and the area behind each wheel. For full-body coverage, request a panel list that identifies trim, seams and exposed edges. Our 10-year PPF warranty covers film and installation."
+      },
+      {
         "question": "How long does installation take, and when can I book?",
         "answer": "Send us your vehicle details and preferred dates. We’ll review paint preparation, coverage and coating cure time, then confirm pricing, drop-off and pickup with you before booking."
       },
@@ -246,6 +250,10 @@
     ],
     "faq": [
       {
+        "question": "How can I compare tint samples with the same shade?",
+        "answer": "Ask for the visible light transmission and total solar energy rejected for each film on comparable glass. Two samples can look equally dark and feel different in direct sun. Send a side view of the car and list the windows you want quoted, including any film that needs removal."
+      },
+      {
         "question": "Can you match existing tint?",
         "answer": "Tell us which windows are already tinted and bring the vehicle for assessment. Appearance can vary with existing glass and film; our team will discuss suitable options."
       },
@@ -322,6 +330,10 @@
     ],
     "faq": [
       {
+        "question": "Does my car need polishing before ceramic coating?",
+        "answer": "Inspect a clean panel under a bright light. If you see wash swirls, ask for a test spot to see what a single polishing stage can achieve. Compare the result before choosing more correction. Your quote should name the coating, surfaces included and first wash instructions."
+      },
+      {
         "question": "Does ceramic coating remove scratches?",
         "answer": "The coating itself does not remove scratches. Paint correction is a separate preparation process that may improve suitable defects before a coating is applied."
       },
@@ -369,6 +381,10 @@
     ],
     "faq": [
       {
+        "question": "Can I arrange service outside Delta?",
+        "answer": "For Richmond, Surrey, Vancouver, Burnaby, New Westminster or Langley, send your neighbourhood, vehicle and service request. For a mobile visit, describe the available shelter, lighting and access. Confirm whether your project needs studio conditions before arranging travel to 6165 BC-17A, Delta, BC V4K 4E2."
+      },
+      {
         "question": "Can you come to my location?",
         "answer": "Yes. Our main shop is in Delta and our mobile team serves all listed areas. Send your address and the service you need so we can plan your appointment."
       },
@@ -410,7 +426,12 @@
         "id": "uv-resistant-finishes"
       }
     ],
-    "faq": [],
+    "faq": [
+      {
+        "question": "Should I choose coloured PPF or vinyl for a daily driver?",
+        "answer": "For a colour change with chip protection, compare coloured PPF samples on a curved panel. For a specific finish or a contrasting roof, start with the vinyl collection. Compare both samples outdoors and check how the original paint will show when you open a door."
+      }
+    ],
     "category": "Coloured PPF"
   },
   {
@@ -445,7 +466,12 @@
         "id": "structural-reinforcement"
       }
     ],
-    "faq": [],
+    "faq": [
+      {
+        "question": "When should I arrange a test fit?",
+        "answer": "Before paint or wrap, share the kit manufacturer, part numbers, wheel widths, offsets and current ride height. A test fit helps identify bumper alignment, arch clearance and mounting changes before you commit to a finish."
+      }
+    ],
     "category": "Wide Body Kits & Custom Fabrication"
   },
   {
@@ -480,7 +506,12 @@
         "id": "clear-coat-finish-work"
       }
     ],
-    "faq": [],
+    "faq": [
+      {
+        "question": "Is the factory paint code enough for a repair?",
+        "answer": "The code gives a starting formula. Sun exposure and earlier refinishing can change the appearance of neighbouring panels. Ask to compare a sprayed sample beside the car in daylight, especially for metallic and pearl finishes."
+      }
+    ],
     "category": "Custom Paint Matching"
   },
   {
@@ -505,7 +536,12 @@
         "id": "commercial-wraps"
       }
     ],
-    "faq": [],
+    "faq": [
+      {
+        "question": "What do you need to quote a fleet?",
+        "answer": "Send a vehicle count by model and wheelbase, photos of both sides and rear doors, and your logo in vector format if available. Flag sliding doors, handles and racks so we can plan legible lettering. For a mixed fleet, check the layout on each body style before production."
+      }
+    ],
     "category": "Commercial Graphics"
   },
   {
@@ -525,7 +561,12 @@
         "id": "exterior-detailing"
       }
     ],
-    "faq": [],
+    "faq": [
+      {
+        "question": "How should I describe the condition of my vehicle?",
+        "answer": "Send a daylight photo of each seating row, carpets and cargo area. Point out pet hair, stains or odours. For exterior work, identify any existing wrap, PPF or coating so we can discuss suitable products and separate cleaning from paint correction."
+      }
+    ],
     "category": "Detailing Services"
   },
   {
@@ -543,6 +584,11 @@
         "text": "Send photos of existing chips, repainted panels or old film so we can discuss preparation before fitting new film."
       }
     ],
-    "faq": []
+    "faq": [
+      {
+        "question": "Will I see a line across my hood?",
+        "answer": "A partial hood installation ends partway up the panel. A full hood installation carries the film to the perimeter, avoiding a line across the painted face. Ask us to mark the film boundary on a photo of your car and identify which edges can be tucked."
+      }
+    ]
   }
 ]
